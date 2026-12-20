@@ -16,7 +16,7 @@
         <li> Software Developer at QYON Sistemas Inteligentes. (12/2024 - 10/2025)</li>
         <li> Backend Developer at Globals: Critical Mission. (10/2025 - 04/2026)</li>
         <li> Backend Developer at Grupo Revise. (04/2026 - 10/2026)</li>
-        <li> Backend Developer at Accenture. (10/2026 - Currently)</li>
+        <li> Backend Engineer at Accenture. (10/2026 - Currently)</li>
     </ul>
 </div>
 
@@ -39,6 +39,9 @@
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
 ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
 
+![Azure](https://img.shields.io/badge/Azure-blue?style=for-the-badge&logo=microsoft%20azure&logoColor=blue&labelColor=FFFFFF&link=https%3A%2F%2Fimages.app.goo.gl%2FK7PN1jYJd57x4q7A8)
+![Databricks](https://img.shields.io/badge/Databricks-%23FF3621.svg?style=for-the-badge&logo=databricks&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-%23D97757.svg?style=for-the-badge&logo=claudecode&logoColor=white)
 
 ### My networks 📱 
 
